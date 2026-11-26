@@ -493,8 +493,8 @@ I am open to discussions on **Lead DevSecOps Roles**, **Azure Cloud Infrastructu
 
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com)
-[![Direct Email](https://img.shields.io/badge/Direct_Email-contact@kumarsumanpriya.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:contact@kumarsumanpriya.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kumar-suman-priya)
+[![Direct Email](https://img.shields.io/badge/Direct_Email-contact@ksumanpriya93@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:contact@kumarsumanpriya.com)
 [![Schedule Technical Call](https://img.shields.io/badge/Calendar-Schedule_Technical_Chat-10B981?style=for-the-badge&logo=google-calendar&logoColor=white)](https://github.com/kumarsumanpriya)
 [![GitHub](https://img.shields.io/badge/GitHub-Follow_@kumarsumanpriya-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/kumarsumanpriya)
 
